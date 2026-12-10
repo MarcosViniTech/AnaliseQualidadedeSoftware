@@ -1,27 +1,17 @@
-# 📊 Qualidade de Software – Avaliação de Qualidade
+# Qualidade de Software – Avaliação de Qualidade
 
-## 📌 Sobre o Projeto
-Repositório destinado a reunir atividade acadêmica desenvolvida na disciplina de Qualidade de Software no segundo semestre, com foco na elaboração de uma planilha com parâmetros de avaliação de qualidade de software.
+**Período:** 3º Semestre de Ciência da Computação (Jan/2026 – Jul/2026)
 
-O trabalho foi desenvolvido em dupla e envolveu a organização dos critérios de avaliação, análise dos parâmetros e preparação de uma apresentação para exposição do projeto ao professor.
+## Sobre o Projeto
 
-## 📁 Atividades Desenvolvidas
+Atividade prática contínua desenvolvida em dupla ao longo das aulas da disciplina de Qualidade de Software, focada na construção evolutiva e refinamento de uma planilha de métricas e parâmetros para avaliação da qualidade de sistemas.
 
-- **Desenvolvimento da Planilha:** elaboração e organização de uma planilha contendo parâmetros para avaliação da qualidade de software.
-- **Análise dos Parâmetros:** análise dos critérios e informações utilizados na avaliação de qualidade.
-- **Elaboração de Slides:** preparação de apresentação para demonstrar e explicar o trabalho desenvolvido.
-- **Apresentação do Projeto:** exposição dos resultados e explicação da planilha ao professor.
+## Minha Atuação
 
-## 🛠️ Ferramentas e Conceitos
-- Excel / Planilhas
-- Qualidade de Software
-- Parâmetros e Critérios de Avaliação
-- Análise de Qualidade
-- Apresentação de Projetos
+* **Análise e Evolução de Métricas:** Levantamento, estruturação e refinamento contínuo (aula a aula) dos critérios e parâmetros de avaliação de qualidade em planilhas.
+* **Comunicação e Apresentação:** Elaboração do material de apoio (slides) e exposição técnica dos resultados consolidados ao professor.
 
-## 🎯 Objetivo e Aprendizados
-Compreender e aplicar conceitos de qualidade de software por meio da elaboração de critérios de avaliação, organização de informações, análise de parâmetros e apresentação dos resultados.
+## Competências e Conhecimentos Aplicados
 
----
-
-**Atividade acadêmica desenvolvida em equipe durante o segundo semestre.**
+* **Técnicos:** Qualidade de Software, Análise de Métricas e Critérios de Avaliação, Excel / Planilhas e Apresentação de Projetos.
+* **Comportamentais:** Trabalho em dupla, melhoria contínua, organização, pensamento analítico.
